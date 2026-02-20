@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tic Tac Toe</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="brand">Tic Tac Toe</h1>
+
+<main>
+
+<div id="top-ui">
+    <div class="mode-select">
+        <button id="pvp">2 Players</button>
+        <button id="ai">Play vs AI</button>
+    </div>
+
+    <div class="scoreboard">
+        <p id="player1-score">Player 1: 0</p>
+        <p id="player2-score">AI: 0</p>
+        <p id="tie-score">Ties: 0</p>
+    </div>
+</div>
+
+<div class="msg-container hide">
+    <p id="msg"></p>
+    <button id="new-game">New Game</button>
+</div>
+
+<div class="container">
+    <div class="game">
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+        <button class="box"></button>
+    </div>
+</div>
+
+<button id="reset-game">Reset Game</button>
+
+</main>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
